@@ -1,0 +1,9 @@
+Para mí, una plataforma que busca que los ciudadanos participen necesita sí o sí tener una base de datos, login y seguridad para que sea seria.
+La base de datos es lo que permite que todo se guarde de forma ordenada, haciendo posible que las propuestas del barrio no se pierdan en el aire.
+El sistema de autenticación nos ayuda a asegurar que los votos y apoyos sean reales, evitando que una misma persona sabotee el proceso o suplante a otra.
+Además, proteger la información sensible no es solo un detalle técnico, es una responsabilidad enorme cuando trabajamos con comunidades.
+Si dejamos expuestos datos como teléfonos o direcciones, podemos poner en riesgo a los líderes comunitarios o a cualquier persona que use la app.
+La tecnología tiene que ser una herramienta segura para que la gente se anime a participar con total tranquilidad y confianza.
+Por eso, cosas como el CRUD, las rutas protegidas y el cifrado no complican la aplicación, sino que la hacen verdaderamente útil y confiable.
+Al final, un buen desarrollador no solo hace que el código funcione, sino que diseña pensando en cuidar a las personas que van a usar su sistema.
+Creo que la tecnología es un canal increíble para el cambio social, siempre y cuando se maneje con total transparencia, orden y seguridad.

@@ -1,0 +1,4 @@
+La pantalla principal tendría una lista limpia con todas las causas disponibles para que la gente las pueda leer fácil. 
+En la parte de arriba, los usuarios conectados van a ver un formulario sencillo con campos para poner el título, la descripción y la fecha para crear una causa nueva. 
+Cada causa de la lista va a tener su propio botón para apoyar y un contador al lado que muestre en tiempo real cuántos apoyos lleva acumulados. 
+Toda la interfaz va a ser súper clara y directa, cuidando siempre de no mostrar contraseñas ni datos privados de los usuarios.

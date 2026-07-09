@@ -1,0 +1,24 @@
+Entidad: Causa
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- fecha
+- comunidad
+
+Propósito:
+Guardar las propuestas o problemas que la gente de la comunidad sube a la plataforma para que los demás puedan verlas.
+
+--------------------------------------------------
+
+Entidad: Apoyo
+
+Campos principales:
+- id
+- causa_id
+- usuario
+- fecha
+
+Propósito:
+Llevar la cuenta de cuántas personas apoyan cada causa, pero asegurando que no se dupliquen los votos ni se expongan los datos reales de nadie.

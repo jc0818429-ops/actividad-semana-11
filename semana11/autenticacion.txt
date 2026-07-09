@@ -1,0 +1,4 @@
+El login sirve básicamente para saber quién es la persona que está entrando a la plataforma antes de dejarla mover cosas o publicar. 
+Es superimportante proteger ciertas rutas porque hay pantallas que manejan información interna o acciones que no cualquiera debería poder cambiar o borrar. 
+En una aplicación comunitaria no se pueden dejar públicos datos como contraseñas, números de cédula, teléfonos o las API keys del servidor. 
+Cuidar esa privacidad es lo que hace que la comunidad confíe en la herramienta y participe sin miedo a que usen mal su información.
